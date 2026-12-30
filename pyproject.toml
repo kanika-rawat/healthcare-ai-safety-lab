@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-ai-safety"
+version = "0.1.0"
+description = "Small clinical AI safety checks for drift, calibration, and audit sampling"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kanika Rawat" }]
+keywords = ["healthcare-ai", "clinical-ai", "model-monitoring", "calibration", "drift"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
